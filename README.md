@@ -2,13 +2,70 @@
 
 A modern Angular application for tracking workout activities and progress. Built with Angular 14+, Angular Material, and Chart.js.
 
-## Live Demo
-[View Live Demo](https://health-challenge-traker.netlify.app/) <!-- You'll add this after deployment -->
+
 
 ## Screenshot
 ![alt text](image.png) <!-- You can add a screenshot of your app here -->
 ![alt text](image-1.png)
 ![alt text](image-2.png)
+
+
+## 🚀 Setup & Installation
+
+Follow these steps to run the project locally:
+
+### 1️⃣ Install Dependencies
+
+```bash
+npm install
+```
+
+### 2️⃣ Install Required Packages
+
+```bash
+npm install bootstrap
+npm install chart.js@4.4.0 ng2-charts@5.0.4
+```
+
+### 3️⃣ Install Angular CLI (if not installed)
+
+```bash
+npm install -g @angular/cli@17
+```
+
+### 4️⃣ Run the Application
+
+```bash
+ng serve
+```
+
+Open your browser and navigate to:
+
+```
+http://localhost:4200/
+```
+
+---
+
+## 🛠️ Environment Details
+
+```bash
+node -v   # v20.20.2
+npm -v    # 10.8.2
+```
+
+✔️ Node: v20.20.2
+✔️ npm: 10.8.2
+
+---
+
+## 📦 Tech Stack
+
+* Angular 17
+* Bootstrap
+* Chart.js
+* ng2-charts
+
 
 ## Features
 
@@ -20,57 +77,6 @@ A modern Angular application for tracking workout activities and progress. Built
 - Visual workout progress with interactive charts
 - Responsive design using Tailwind CSS
 - Data persistence using localStorage
-
-## Prerequisites
-
-Before you begin, ensure you have the following installed:
-- Node.js (v14 or higher)
-- npm (v6 or higher)
-- Angular CLI (v14.x.x)
-  ```bash
-  npm install -g @angular/cli@14
-  ```
-
-## Local Development Setup
-
-1. Clone the repository
-   ```bash
-   git clone <repository-url>
-   cd health-challenge-tracker
-   ```
-
-2. Install dependencies
-   ```bash
-   npm install
-   ```
-
-3. Start the development server
-   ```bash
-   ng serve
-   ```
-
-4. Open your browser and navigate to `http://localhost:4200`
-
-## Running Tests
-
-Run unit tests with code coverage:
-```bash
-ng test --code-coverage
-```
-
-![image](https://github.com/user-attachments/assets/939f2156-14a6-41de-a492-84291a4f8af2)
-
-
-The code coverage report will be generated in the `coverage` directory.
-
-## Build for Production
-
-To create a production build:
-```bash
-ng build --configuration production
-```
-
-The build artifacts will be stored in the `dist/health-challenge-tracker` directory.
 
 
 ## Technologies Used
